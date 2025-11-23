@@ -1,0 +1,19 @@
+<!-- FAVICON SVG (Vintage Monogram) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img">
+  <defs>
+    <style>
+      .cream { fill: #f6efe3; }
+      .dark-stroke { stroke: #2b2b2b; stroke-width: 10; fill: none; stroke-linecap: round; }
+      .dark-fill { fill: #2b2b2b; }
+      .badge { fill: #f6efe3; stroke: #2b2b2b; stroke-width: 10; }
+    </style>
+  </defs>
+
+  <!-- Badge -->
+  <rect width="128" height="128" rx="20" class="badge" />
+
+  <!-- Centered Vintage V -->
+  <g transform="translate(64,64)">
+    <path d="M -26 -14 L 0 34 L 26 -14" class="dark-stroke" />
+  </g>
+</svg>

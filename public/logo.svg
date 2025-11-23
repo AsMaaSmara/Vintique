@@ -1,0 +1,35 @@
+<!-- VINTIQUE — VINTAGE LOGO (Standalone SVG) -->
+
+<!-- LOGO SVG (Vintage Badge Style) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img">
+  <defs>
+    <style>
+      .cream { fill: #f6efe3; }
+      .dark { fill: #2b2b2b; stroke: #2b2b2b; }
+      .stroke-dark { stroke: #2b2b2b; fill: none; stroke-width: 6; }
+      .badge { fill: #f6efe3; stroke: #2b2b2b; stroke-width: 10; }
+      .text-main { font-family: 'Georgia', serif; font-size: 90px; font-weight: 700; fill: #2b2b2b; letter-spacing: 4px; }
+      .subtext { font-family: 'Georgia', serif; font-size: 22px; fill: #2b2b2b; letter-spacing: 6px; }
+      .decor { stroke: #2b2b2b; stroke-width: 4; stroke-linecap: round; }
+    </style>
+  </defs>
+
+  <!-- Badge Shape -->
+  <g transform="translate(150,150)">
+    <rect x="-120" y="-80" width="240" height="160" rx="24" class="badge" />
+
+    <!-- Decorative lines -->
+    <line x1="-90" y1="-45" x2="90" y2="-45" class="decor" />
+    <line x1="-90" y1="45" x2="90" y2="45" class="decor" />
+
+    <!-- V monogram -->
+    <path d="M -45 -20 L 0 60 L 45 -20" class="dark" stroke-width="12" fill="none" stroke-linecap="round" />
+  </g>
+
+  <!-- Wordmark and Subtitle -->
+  <g transform="translate(330,170)">
+    <text class="text-main">VINTIQUE</text>
+    <text y="50" class="subtext">AUTHENTIC VINTAGE WATCHES</text>
+  </g>
+</svg>
+
